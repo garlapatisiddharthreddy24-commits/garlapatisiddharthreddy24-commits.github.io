@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddharth Garlapati · Portfolio · AI Agents &amp; AI Solutions</title>
+<meta name="description" content="I started as the data guy. Now I make sure AI actually works for the people who use it. AI Agents &amp; AI Solutions, AI Operations, AI Product &amp; Business Analysis. MS in MIS, University of Houston.">
+
+<!-- ===== LINK PREVIEW (LinkedIn, WhatsApp, X) ===== -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://garlapatisiddharthreddy24-commits.github.io/">
+<meta property="og:title" content="Siddharth Garlapati · Portfolio">
+<meta property="og:description" content="I started as the data guy. Now I make sure AI actually works for the people who use it. AI Agents &amp; AI Solutions · MS in MIS, University of Houston.">
+<meta property="og:image" content="https://garlapatisiddharthreddy24-commits.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Siddharth Garlapati, Portfolio. AI Agents and AI Solutions. University of Houston.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Siddharth Garlapati · Portfolio">
+<meta name="twitter:description" content="I started as the data guy. Now I make sure AI actually works for the people who use it.">
+<meta name="twitter:image" content="https://garlapatisiddharthreddy24-commits.github.io/preview.jpg">
+<link rel="canonical" href="https://garlapatisiddharthreddy24-commits.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232DD4BF'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230B1530'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='url(%23g)'%3ESG%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script>
+  // Set theme before the page paints (no flash). Saved choice wins, else system setting.
+  (function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+  if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+  document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js')})();
+</script>
+
+<style>
+/* ========== COLORS (edit here) ========== */
+:root{
+  --bg:#0B1220; --surface:#111A2E; --surface-2:#17223B; --line:#243352;
+  --text:#E8EDF7; --muted:#9DA9C2; --navy:#0B1530;
+  --g1:#2DD4BF; --g2:#6366F1; --g3:#A78BFA;
+  --teal:#2DD4BF; --violet:#A78BFA; --indigo:#818CF8;
+  --grad:linear-gradient(120deg,var(--g1),var(--g2) 55%,var(--g3));
+  --shadow:0 1px 0 rgba(255,255,255,.03), 0 10px 30px rgba(0,0,0,.25);
+  --radius:16px;
+  --head:'Space Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+[data-theme="light"]{
+  --bg:#F6F8FC; --surface:#FFFFFF; --surface-2:#EEF2F9; --line:#DCE3EF;
+  --text:#0B1530; --muted:#4B587A;
+  --g1:#0D9488; --g2:#4F46E5; --g3:#7C3AED;
+  --teal:#0F766E; --violet:#6D28D9; --indigo:#4338CA;
+  --shadow:0 1px 2px rgba(11,21,48,.05), 0 10px 30px rgba(11,21,48,.07);
+}
+
+/* ========== BASE ========== */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section{padding:88px 0}
+.eyebrow{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.section-title{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.section-sub{color:var(--muted);max-width:640px;margin-bottom:40px}
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ========== NAV ========== */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 16px var(--head)}
+.brand-mark{width:32px;height:32px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#fff;font:700 13px var(--head)}
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
+.nav-links a:hover{color:var(--text)}
+.theme-btn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;display:grid;place-items:center}
+.theme-btn svg{width:18px;height:18px}
+.icon-sun{display:none}[data-theme="light"] .icon-sun{display:block}[data-theme="light"] .icon-moon{display:none}
+
+/* ========== HERO ========== */
+.hero{position:relative;padding:96px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;background:
+  radial-gradient(40% 50% at 18% 30%,color-mix(in srgb,var(--g1) 22%,transparent),transparent 70%),
+  radial-gradient(35% 45% at 82% 20%,color-mix(in srgb,var(--g3) 22%,transparent),transparent 70%),
+  radial-gradient(30% 40% at 60% 80%,color-mix(in srgb,var(--g2) 14%,transparent),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000 30%,transparent);-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent);opacity:.6;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hello{font:500 18px var(--body);color:var(--muted);margin-bottom:18px}
+.hello strong{color:var(--text);font-weight:600}
+.hero h1{font-size:clamp(34px,6vw,64px);max-width:920px;font-weight:700}
+.focus{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 22px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:15px;font-weight:500}
+.chip.primary{border-color:transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--grad) border-box;border:1.5px solid transparent}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.meta{color:var(--muted);font-size:16px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.meta .avail{color:var(--text);font-weight:600}
+.meta .avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 25%,transparent)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font:600 15px var(--body);text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--text);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px);border-color:var(--g2)}
+.btn.solid{background:var(--grad);border-color:transparent;color:#fff}
+
+/* ========== SUMMARY ========== */
+.summary{padding:24px 0 40px}
+.summary-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:var(--shadow)}
+.summary-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:26px}
+.summary-top p{font-size:clamp(18px,2.2vw,21px);max-width:720px;margin:0;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface-2);border-radius:14px;padding:20px}
+.stat b{display:block;font:700 clamp(30px,3.4vw,40px)/1 var(--head);margin-bottom:10px}
+.stat span{display:block;font-size:15px;line-height:1.45}
+.stat small{display:block;margin-top:10px;color:var(--muted);font-size:13px}
+
+/* ========== JOURNEY ========== */
+.journey{padding:48px 0 24px}
+.journey h2{font-size:22px;margin-bottom:22px}
+.track{list-style:none;margin:0;padding:0 0 10px;display:grid;grid-template-columns:repeat(7,minmax(130px,1fr));gap:0;overflow-x:auto;scrollbar-width:thin}
+.track li{position:relative;padding-top:26px}
+.track li::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:var(--line)}
+.track li:first-child::before{left:9px}
+.track li:last-child::before{background:linear-gradient(90deg,var(--line),transparent)}
+.track li::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--g2)}
+.track li.now::after{background:var(--grad);border-color:transparent;box-shadow:0 0 0 5px color-mix(in srgb,var(--g1) 22%,transparent)}
+.track a{display:block;text-decoration:none;padding-right:14px}
+.track .when,.track .what{display:block}
+.track .when{font:600 13px var(--body);color:var(--teal);letter-spacing:.04em}
+.track .what{font-size:15px;font-weight:500;line-height:1.35;margin-top:4px}
+.track a:hover .what{text-decoration:underline;text-decoration-color:var(--g2);text-underline-offset:3px}
+
+/* ========== CHAPTERS ========== */
+.story{padding-top:56px}
+.chapter{display:grid;grid-template-columns:300px 1fr;gap:48px;padding:56px 0;border-top:1px solid var(--line);align-items:start}
+.chapter:first-of-type{border-top:0}
+.art{position:sticky;top:100px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.art svg{display:block;width:100%;height:auto}
+.art .num{display:block;font:700 13px var(--head);color:var(--muted);letter-spacing:.12em;margin-bottom:6px}
+.kicker{font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.chapter h2{font-size:clamp(26px,3.2vw,34px);margin-bottom:18px}
+.chapter .body{max-width:680px}
+.chapter .body p{color:var(--text)}
+.results{margin-top:22px;border-radius:14px;padding:18px 20px;background:linear-gradient(var(--surface-2),var(--surface-2)) padding-box,var(--grad) border-box;border:1px solid transparent}
+.results h3{font:600 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.results ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.results li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:15.5px}
+.results li b{font:700 20px var(--head)}
+.tag{display:inline-block;font:600 11.5px/1 var(--body);letter-spacing:.04em;padding:5px 8px;border-radius:6px;white-space:nowrap}
+.tag.real{color:var(--teal);background:color-mix(in srgb,var(--teal) 14%,transparent)}
+.tag.personal{color:var(--violet);background:color-mix(in srgb,var(--violet) 16%,transparent)}
+.tag.class{color:var(--indigo);background:color-mix(in srgb,var(--indigo) 16%,transparent)}
+.tools{margin-top:14px;color:var(--muted);font-size:14.5px}
+.projects{display:grid;gap:16px;margin-top:6px}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.project-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}
+.project h3{font-size:20px}
+.project p{font-size:16px}
+.project .proof{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:4px}
+.project .proof b{font:700 22px var(--head)}
+.project .proof span{color:var(--muted);font-size:14.5px}
+.link{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;text-decoration:none;color:var(--g2)}
+[data-theme="dark"] .link{color:var(--indigo)}
+.link:hover{text-decoration:underline;text-underline-offset:3px}
+.chapter.flash .body{animation:flash 1.6s ease}
+@keyframes flash{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--g2) 0%,transparent)}20%{box-shadow:0 0 0 10px color-mix(in srgb,var(--g2) 18%,transparent);border-radius:12px}100%{box-shadow:0 0 0 0 transparent}}
+
+/* ========== TRY IT ========== */
+.try-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:var(--shadow);max-width:820px}
+.policy{background:var(--surface-2);border-left:3px solid var(--g1);border-radius:10px;padding:14px 18px;font-size:16px;margin-bottom:18px}
+.policy small{display:block;color:var(--muted);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.question{font:600 18px var(--head);margin-bottom:14px}
+.answers{display:grid;gap:10px}
+.answer{text-align:left;font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;display:flex;gap:12px;align-items:flex-start;transition:border-color .15s,background .15s}
+.answer:hover:not(:disabled){border-color:var(--g2)}
+.answer .who{flex:none;font:600 12px var(--body);color:var(--muted);background:var(--surface-2);border-radius:6px;padding:4px 7px;margin-top:2px}
+.answer:disabled{cursor:default}
+.answer.is-wrong{border-color:#E5484D;background:color-mix(in srgb,#E5484D 9%,var(--bg))}
+.answer.is-ok{opacity:.65}
+.answer.picked.is-ok{opacity:1;border-color:var(--g2)}
+.verdict{margin-top:18px;padding:16px 18px;border-radius:12px;background:var(--surface-2);display:none}
+.verdict.show{display:block}
+.verdict strong{display:block;font:600 17px var(--head);margin-bottom:6px}
+.try-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.try-foot small{color:var(--muted)}
+
+/* ========== SKILLS ========== */
+.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.skill-group h3{font-size:18px;margin-bottom:14px}
+.skill-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.skill-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15.5px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.skill-list li:last-child{border-bottom:0;padding-bottom:0}
+.proof-links{display:flex;gap:6px;flex:none}
+.proof-links a{font:600 12px var(--body);text-decoration:none;padding:5px 8px;border-radius:6px;background:var(--surface-2);color:var(--muted);white-space:nowrap}
+.proof-links a:hover{color:var(--text);background:color-mix(in srgb,var(--g2) 18%,var(--surface-2))}
+
+/* ========== CERTS ========== */
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.cert{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;min-height:150px;transition:transform .15s,border-color .15s}
+a.cert:hover{transform:translateY(-2px);border-color:var(--g2)}
+.cert .cat{align-self:flex-start;font:600 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.cert h3{font:600 16.5px/1.35 var(--head)}
+.cert .org{color:var(--muted);font-size:14px;margin-top:auto}
+.cert .view{color:var(--g2);font-weight:600;font-size:14px}
+
+/* ========== CONTACT ========== */
+.contact-card{position:relative;overflow:hidden;border-radius:24px;padding:48px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.contact-card::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 80% at 100% 0%,color-mix(in srgb,var(--g3) 20%,transparent),transparent 70%),radial-gradient(40% 70% at 0% 100%,color-mix(in srgb,var(--g1) 18%,transparent),transparent 70%);pointer-events:none}
+.contact-card>*{position:relative}
+.contact-card h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+.contact-card p{color:var(--muted);max-width:560px}
+.email-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:26px 0 16px}
+.email{font:600 clamp(17px,2.4vw,22px) var(--head);background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;word-break:break-all}
+.copy-msg{color:var(--teal);font-weight:600;font-size:14px;min-width:60px}
+
+footer{padding:40px 0 56px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* ========== MOTION ========== */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.chapter.flash .body{animation:none}}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width:900px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapter{grid-template-columns:1fr;gap:22px}
+  .art{position:static;max-width:340px;padding:14px}
+  .skill-groups{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .nav-links a.hide-sm{display:none}
+  .nav-links{gap:14px}
+  .hero{padding:64px 0 48px}
+  .section{padding:64px 0}
+  .summary-card,.try-card{padding:22px}
+  .contact-card{padding:28px 22px}
+  .stats{gap:10px}
+  .stat{padding:16px}
+  .chapter{padding:44px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- Shared gradient used by every chapter drawing -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="220">
+      <stop offset="0" style="stop-color:var(--g1)"/>
+      <stop offset=".55" style="stop-color:var(--g2)"/>
+      <stop offset="1" style="stop-color:var(--g3)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">SG</span><span>Siddharth Garlapati</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="hide-sm" href="#story">Story</a>
+      <a class="hide-sm" href="#skills">Skills</a>
+      <a class="hide-sm" href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <p class="hello">Hi, I'm <strong>Siddharth Garlapati</strong>.</p>
+    <h1>I started as the data guy. Now I make sure AI <span class="grad-text">actually works</span> for the people who use it.</h1>
+    <div class="focus" aria-label="Roles I'm looking for">
+      <span class="chip primary"><span class="dot"></span>AI Agents &amp; AI Solutions</span>
+      <span class="chip">AI Operations</span>
+      <span class="chip">AI Product &amp; Business Analysis</span>
+    </div>
+    <div class="meta">
+      <span>MS in Management Information Systems, University of Houston</span>
+      <span>Houston, TX · open to relocating</span>
+      <span class="avail">Available February 1, 2027</span>
+    </div>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Get in touch</a>
+      <a class="btn" href="#ch1">Read my story ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 30-SECOND SUMMARY ===== -->
+<section class="summary" aria-labelledby="sumTitle">
+  <div class="wrap">
+    <div class="summary-card reveal">
+      <div class="summary-top">
+        <div>
+          <div class="eyebrow" id="sumTitle">In 30 seconds</div>
+          <p>I implement AI tools, test whether they give the right answers, monitor them after launch, and help people adopt them.</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b class="grad-text">23%</b><span>faster reconciliation for a distributor client</span><small>Accenture · real work</small></div>
+        <div class="stat"><b class="grad-text">120+</b><span>students coached on a new simulation tool</span><small>UH teaching assistant · real work</small></div>
+        <div class="stat"><b class="grad-text">44x</b><span>lower AI output cost on structured tasks, no accuracy loss</span><small>Personal project</small></div>
+        <div class="stat"><b class="grad-text">Launch</b><span>took a healthcare AI agent from requirements to launch</span><small>RagaAI · real work</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MY JOURNEY ===== -->
+<section class="journey" aria-labelledby="journeyTitle">
+  <div class="wrap">
+    <h2 id="journeyTitle">My journey</h2>
+    <ol class="track">
+      <li><a href="#ch2"><span class="when">FEB 2023</span><span class="what">Joined Accenture</span></a></li>
+      <li><a href="#ch1"><span class="when">JUN 2024</span><span class="what">BS in Information Technology</span></a></li>
+      <li><a href="#ch3"><span class="when">AUG 2025</span><span class="what">Teaching assistant, UH Bauer</span></a></li>
+      <li><a href="#ch4"><span class="when">JUN 2026</span><span class="what">RagaAI, healthcare AI</span></a></li>
+      <li><a href="#ch5"><span class="when">AUG 2026</span><span class="what">UH AI Solutions</span></a></li>
+      <li><a href="#ch3"><span class="when">DEC 2026</span><span class="what">MS in MIS</span></a></li>
+      <li class="now"><a href="#ch7"><span class="when">FEB 2027</span><span class="what">Available to start</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== THE STORY ===== -->
+<section class="story" id="story" aria-label="My story">
+  <div class="wrap">
+
+    <!-- CHAPTER 1 -->
+    <article class="chapter reveal" id="ch1">
+      <div class="art" aria-hidden="true"><span class="num">01</span>
+        <svg viewBox="0 0 320 220">
+          <line x1="20" y1="192" x2="300" y2="192" stroke="var(--line)" stroke-width="2"/>
+          <g fill="url(#gA)"><rect x="30" y="146" width="24" height="46" rx="5" opacity=".45"/><rect x="64" y="118" width="24" height="74" rx="5" opacity=".6"/><rect x="98" y="88" width="24" height="104" rx="5" opacity=".8"/><rect x="132" y="60" width="24" height="132" rx="5"/></g>
+          <g stroke="url(#gA)" stroke-width="1.8" fill="none" opacity=".9"><path d="M192 74 L238 44 L288 80 L254 132 L204 124 Z M192 74 L254 132 M238 44 L204 124 M288 80 L204 124"/></g>
+          <g fill="var(--surface)" stroke="url(#gA)" stroke-width="2.5"><circle cx="192" cy="74" r="8"/><circle cx="238" cy="44" r="8"/><circle cx="288" cy="80" r="8"/><circle cx="254" cy="132" r="8"/><circle cx="204" cy="124" r="8"/></g>
+          <path d="M160 160 C176 160 178 140 192 140" stroke="url(#gA)" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 1 · Hyderabad, India</div>
+        <h2>Where it started: the data guy</h2>
+        <p>I started as the data guy. My IT degree and my first job were SQL, spreadsheets and dashboards: turning messy numbers into something people could decide with.</p>
+        <p>Then AI showed up, and I got hooked. What pulled me in wasn't building models. It was the question that comes after launch: is the AI giving the right answers, and are people actually using it? I wanted to be the person who could answer that with data.</p>
+        <div class="results"><h3>Education</h3><ul><li>BS in Information Technology, Anurag University, Hyderabad · 2024</li></ul></div>
+      </div>
+    </article>
+
+    <!-- CHAPTER 2 -->
+    <article class="chapter reveal" id="ch2">
+      <div class="art" aria-hidden="true"><span class="num">02</span>
+        <svg viewBox="0 0 320 220">
+          <g fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5">
+            <rect x="24" y="30" width="96" height="24" rx="6"/><rect x="24" y="68" width="96" height="24" rx="6"/><rect x="24" y="106" width="96" height="24" rx="6"/><rect x="24" y="144" width="96" height="24" rx="6"/>
+            <rect x="200" y="30" width="96" height="24" rx="6"/><rect x="200" y="68" width="96" height="24" rx="6"/><rect x="200" y="106" width="96" height="24" rx="6"/><rect x="200" y="144" width="96" height="24" rx="6"/>
+          </g>
+          <g fill="url(#gA)" opacity=".55"><rect x="34" y="39" width="50" height="6" rx="3"/><rect x="34" y="77" width="62" height="6" rx="3"/><rect x="34" y="115" width="44" height="6" rx="3"/><rect x="34" y="153" width="56" height="6" rx="3"/><rect x="210" y="39" width="50" height="6" rx="3"/><rect x="210" y="77" width="44" height="6" rx="3"/><rect x="210" y="115" width="62" height="6" rx="3"/><rect x="210" y="153" width="56" height="6" rx="3"/></g>
+          <g stroke="url(#gA)" stroke-width="2" fill="none"><path d="M120 42 H200"/><path d="M120 80 C160 80 160 118 200 118"/><path d="M120 118 C160 118 160 80 200 80"/><path d="M120 156 H200"/></g>
+          <circle cx="160" cy="196" r="14" fill="url(#gA)"/><path d="M153 196 l5 5 l9 -10" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 2 · Accenture · Feb 2023 to Nov 2024 · Full-time</div>
+        <h2>Data that changed how a business ran</h2>
+        <p>As an Analytics &amp; Strategy Analyst, I worked across several clients. For a cement and steel distributor, I pulled data from their SAP system (the software that runs their orders and inventory). Then I worked with their manufacturing and warehouse teams to find where reconciliation, the matching of records between systems, was getting stuck.</p>
+        <p>I wrote Python scripts to cut repetitive manual work and built dashboards for executives. On other projects, I built cost-benefit and market-entry analyses for solar and wind projects, and wrote SOPs and strategy decks for a healthcare client.</p>
+        <div class="results"><h3>Results</h3><ul><li><b class="grad-text">23%</b> faster reconciliation for the distributor <span class="tag real">Real work</span></li></ul></div>
+        <p class="tools">Tools: SQL, Python, Excel, SAP data, Jira, PowerPoint</p>
+      </div>
+    </article>
+
+    <!-- CHAPTER 3 -->
+    <article class="chapter reveal" id="ch3">
+      <div class="art" aria-hidden="true"><span class="num">03</span>
+        <svg viewBox="0 0 320 220">
+          <path d="M30 120 C80 112 110 86 150 82 S240 40 292 28" stroke="url(#gA)" stroke-width="2.5" fill="none" stroke-dasharray="3 6" stroke-linecap="round"/>
+          <path d="M276 22 L294 27 L284 42" stroke="url(#gA)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="var(--surface-2)" stroke="url(#gA)" stroke-width="2"><rect x="24" y="148" width="56" height="44" rx="9"/><rect x="132" y="148" width="56" height="44" rx="9"/><rect x="240" y="148" width="56" height="44" rx="9"/></g>
+          <g stroke="url(#gA)" stroke-width="2" fill="none"><path d="M82 170 H128 M122 164 l7 6 l-7 6"/><path d="M190 170 H236 M230 164 l7 6 l-7 6"/></g>
+          <g fill="url(#gA)"><path d="M38 182 v-14 l8 -6 v6 l8 -6 v6 l8 -6 v20z"/><rect x="146" y="160" width="28" height="22" rx="3" opacity=".8"/><rect x="152" y="166" width="16" height="16" rx="2" fill="var(--surface-2)"/><path d="M254 170 h28 l-4 -8 h-20z M256 172 h24 v10 h-24z"/></g>
+          <text x="160" y="214" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="var(--muted)" letter-spacing="1.5">SUPPLY → ROI</text>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 3 · Houston · Teaching assistant, Aug 2025 to May 2026</div>
+        <h2>Houston: my MS and my first time teaching</h2>
+        <p>I came to Houston for an MS in Management Information Systems at the University of Houston's C.T. Bauer College of Business. I finish in December 2026.</p>
+        <p>As a teaching assistant for Supply Chain Strategy, I coached students through Inchainge, a simulation where teams make supply chain decisions and see the return on investment (ROI). Most of the job was helping people get comfortable with a tool that was new to them. I've been doing that ever since, now with AI.</p>
+        <div class="results"><h3>Results</h3><ul><li><b class="grad-text">120+</b> students coached <span class="tag real">Real work</span></li></ul></div>
+      </div>
+    </article>
+
+    <!-- CHAPTER 4 -->
+    <article class="chapter reveal" id="ch4">
+      <div class="art" aria-hidden="true"><span class="num">04</span>
+        <svg viewBox="0 0 320 220">
+          <path d="M44 150 C90 150 90 70 140 70 S200 150 240 150 S270 70 284 64" stroke="var(--line)" stroke-width="3" fill="none"/>
+          <path d="M44 150 C90 150 90 70 140 70 S200 150 240 150 S270 70 284 64" stroke="url(#gA)" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+          <g fill="var(--surface)" stroke="url(#gA)" stroke-width="2.5"><circle cx="44" cy="150" r="13"/><circle cx="140" cy="70" r="13"/><circle cx="240" cy="150" r="13"/></g>
+          <circle cx="284" cy="64" r="16" fill="url(#gA)"/><path d="M276 64 l6 6 l10 -12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <g font-family="Inter,sans-serif" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="600"><text x="44" y="182">NEEDS</text><text x="140" y="44">USER STORIES</text><text x="240" y="182">TESTING</text><text x="268" y="34">LAUNCH</text></g>
+          <g transform="translate(24,22)"><rect width="34" height="34" rx="9" fill="url(#gA)" opacity=".9"/><path d="M17 8 v18 M8 17 h18" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 4 · RagaAI · Jun to Aug 2026</div>
+        <h2>Putting an AI agent into a real clinic</h2>
+        <p>RagaAI builds AI agents for healthcare. I worked on the VOB (verification of benefits) agent, which checks a patient's insurance benefits before a visit, a task clinic staff usually do by hand.</p>
+        <p>I visited clinics in person and mapped how staff actually worked in their electronic health records system. I turned that into user stories for the engineers. Then I took the agent through user acceptance testing (staff test it before it goes live) to launch, ran demos, and helped staff adopt it.</p>
+        <p>I also monitored live agents, including one for prior authorization, and flagged quality and risk issues. I brought staff and CFO feedback back to the product managers. I completed HIPAA training before any client work.</p>
+        <div class="results"><h3>Results</h3><ul><li><b class="grad-text">Launched</b> requirements → user stories → testing → launch <span class="tag real">Real work</span></li><li>Healthcare clinics · HIPAA trained</li></ul></div>
+        <p class="tools">Skills: requirements, user stories, UAT, demos, training, AI agent monitoring</p>
+      </div>
+    </article>
+
+    <!-- CHAPTER 5 -->
+    <article class="chapter reveal" id="ch5">
+      <div class="art" aria-hidden="true"><span class="num">05</span>
+        <svg viewBox="0 0 320 220">
+          <g fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5">
+            <path d="M28 24 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z"/>
+            <path d="M128 24 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z"/>
+            <path d="M28 92 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z"/>
+            <path d="M228 92 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z"/>
+            <path d="M128 92 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z"/>
+          </g>
+          <path d="M228 24 h64 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-50 l-10 9 v-9 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8z" fill="var(--surface)" stroke="url(#gA)" stroke-width="2.5"/>
+          <g fill="url(#gA)"><rect x="236" y="36" width="40" height="5" rx="2.5"/><rect x="236" y="47" width="28" height="5" rx="2.5"/><circle cx="298" cy="24" r="9"/></g>
+          <path d="M298 19 v6 M298 28.5 v.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <g fill="var(--line)"><rect x="36" y="36" width="40" height="5" rx="2.5"/><rect x="36" y="47" width="28" height="5" rx="2.5"/><rect x="136" y="36" width="40" height="5" rx="2.5"/><rect x="136" y="47" width="28" height="5" rx="2.5"/><rect x="36" y="104" width="40" height="5" rx="2.5"/><rect x="36" y="115" width="28" height="5" rx="2.5"/><rect x="136" y="104" width="40" height="5" rx="2.5"/><rect x="136" y="115" width="28" height="5" rx="2.5"/><rect x="236" y="104" width="40" height="5" rx="2.5"/><rect x="236" y="115" width="28" height="5" rx="2.5"/></g>
+          <path d="M20 182 H96 l10 -22 l12 40 l12 -50 l12 44 l8 -12 H300" stroke="url(#gA)" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 5 · University of Houston, AI Solutions · Aug to Dec 2026</div>
+        <h2>Watching AI after launch</h2>
+        <p>This is the part of the work I care about most: checking how the university's 23 department chatbots actually performed for the people using them. I ran the conversation data through Claude Code and Codex, removed private information, and built a Power BI product for leadership and the departments.</p>
+        <p>One finding: people who asked to talk to a human often got no response, mostly on weekends. <strong>The university changed its coverage hours.</strong> I also built rule-based triage that ranks the chatbots by how urgently they need attention, and I reported problems in AI answers to the departments that own them.</p>
+        <p>I proposed a weekly digest so each department sees its own chatbot's problems. Leadership approved a prototype, and I started building it in Python and Power Automate. I also worked on new agents in Copilot Studio and Azure AI Foundry.</p>
+        <div class="results"><h3>Results</h3><ul>
+          <li><b class="grad-text">23</b> department chatbots monitored <span class="tag real">Real work</span></li>
+          <li>A finding led to new coverage hours <span class="tag real">Real work</span></li>
+          <li>Digest prototype approved by leadership <span class="tag real">Real work</span></li>
+        </ul></div>
+        <p class="tools">Tools: Claude Code, Codex, Power BI (Power Query, DAX), SharePoint, Power Automate, Copilot Studio, Azure AI Foundry, Python</p>
+      </div>
+    </article>
+
+    <!-- CHAPTER 6 -->
+    <article class="chapter reveal" id="ch6">
+      <div class="art" aria-hidden="true"><span class="num">06</span>
+        <svg viewBox="0 0 320 220">
+          <rect x="30" y="20" width="180" height="180" rx="14" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5"/>
+          <g fill="var(--line)"><rect x="76" y="46" width="110" height="8" rx="4"/><rect x="76" y="86" width="96" height="8" rx="4"/><rect x="76" y="126" width="118" height="8" rx="4"/><rect x="76" y="166" width="84" height="8" rx="4"/></g>
+          <g fill="url(#gA)"><circle cx="56" cy="50" r="11"/><circle cx="56" cy="90" r="11"/><circle cx="56" cy="170" r="11"/></g>
+          <g stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M51 50 l4 4 l7 -8"/><path d="M51 90 l4 4 l7 -8"/><path d="M51 170 l4 4 l7 -8"/></g>
+          <circle cx="56" cy="130" r="11" fill="#E5484D"/><path d="M52 126 l8 8 M60 126 l-8 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="232" cy="118" r="44" fill="none" stroke="url(#gA)" stroke-width="7"/>
+          <path d="M264 152 l30 32" stroke="url(#gA)" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="232" cy="118" r="34" fill="color-mix(in srgb,var(--g2) 10%,transparent)"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 6 · What I build on my own · 2026</div>
+        <h2>Testing AI before I trust it</h2>
+        <p>Outside work, I build AI tools to learn how they fail and how to measure them. Each project is labeled for what it is.</p>
+        <div class="projects">
+          <div class="project">
+            <div class="project-head"><h3>RAG system</h3><span class="tag personal">Personal project</span></div>
+            <p>An AI that answers questions from a set of documents, cites its sources, and says "I don't know" when the documents don't cover the question. I built it in Python on the Anthropic API, using Chroma and Pinecone to store the documents.</p>
+            <p>One prompting approach cut output cost 44x on structured tasks with no loss in accuracy. When the best answer was ranking 4th, I added a reranking step and measured retrieval before and after. I also graded answers with an AI judge and a test set, and caught one of my own test cases that was wrong.</p>
+            <div class="proof"><b class="grad-text">44x</b><span>lower output cost, no accuracy loss</span><a class="link" href="https://github.com/garlapatisiddharthreddy24-commits/llm-rag-agents" target="_blank" rel="noopener">View the code on GitHub ↗</a></div>
+          </div>
+          <div class="project">
+            <div class="project-head"><h3>HR policy agent</h3><span class="tag personal">Personal project</span></div>
+            <p>An HR policy assistant built in Microsoft Copilot Studio. It answers questions from HR documents stored in SharePoint instead of from the AI's general knowledge. I tested it on 35 policy questions.</p>
+            <div class="proof"><b class="grad-text">29 of 35</b><span>answers accurate</span></div>
+          </div>
+          <div class="project">
+            <div class="project-head"><h3>TrackHire</h3><span class="tag class">Class project · Cloud &amp; Generative AI Solutions</span></div>
+            <p>A web app for tracking job applications and resumes. I turned the product requirements into an 8-screen spec, had Lovable's AI agent generate the full app, then tested every AI-generated feature end to end before launch. It has sign-in, a cloud database, file storage, a Kanban-style application board, and a no-login demo mode for reviewers. I also hosted a companion resume site on AWS S3.</p>
+            <div class="proof"><b class="grad-text">8 screens</b><span>spec to launched app</span><a class="link" href="https://trackhire-siddharth.lovable.app" target="_blank" rel="noopener">Try the live demo ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CHAPTER 7 -->
+    <article class="chapter reveal" id="ch7">
+      <div class="art" aria-hidden="true"><span class="num">07</span>
+        <svg viewBox="0 0 320 220">
+          <path d="M24 196 C90 190 120 150 150 120" stroke="url(#gA)" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M150 120 C182 88 220 60 270 44" stroke="url(#gA)" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <g fill="url(#gA)"><circle cx="24" cy="196" r="6"/><circle cx="62" cy="186" r="6"/><circle cx="104" cy="166" r="6"/><circle cx="150" cy="120" r="9"/></g>
+          <circle cx="150" cy="120" r="18" fill="none" stroke="url(#gA)" stroke-width="2" opacity=".5"/>
+          <path d="M282 18 l7 16 l17 2 l-13 11 l4 17 l-15 -9 l-15 9 l4 -17 l-13 -11 l17 -2z" fill="url(#gA)"/>
+          <text x="150" y="160" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="var(--muted)" letter-spacing="1.5">NOW</text>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="kicker">Chapter 7 · Starting February 2027</div>
+        <h2>What's next</h2>
+        <p>I finish my MS in December 2026. I'm looking for a full-time role in AI agents and AI solutions, where I implement AI, test it, monitor it, and help teams use it. AI operations and AI product or business analysis are close fits too.</p>
+        <p>I'm available February 1, 2027, in Houston or wherever the role is.</p>
+        <p>Outside work, you'll find me traveling, hunting for good coffee, or with music on.</p>
+        <div class="results"><h3>Looking for</h3><ul><li>AI Agents &amp; AI Solutions · AI Operations · AI Product &amp; Business Analysis</li></ul></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== TRY IT ===== -->
+<section class="section" id="try" aria-labelledby="tryTitle">
+  <div class="wrap">
+    <div class="eyebrow">Try it</div>
+    <h2 class="section-title" id="tryTitle">Spot the wrong AI answer</h2>
+    <p class="section-sub">This is the part of AI work I enjoy most: catching answers that sound right but aren't. Below is a made-up company policy and three AI answers. One is wrong. Can you find it?</p>
+    <div class="try-card reveal">
+      <div class="policy"><small>Policy (made up for this demo)</small><span id="tPolicy"></span></div>
+      <div class="question" id="tQuestion"></div>
+      <div class="answers" id="tAnswers" role="group" aria-label="AI answers"></div>
+      <div class="verdict" id="tVerdict" aria-live="polite"><strong id="tVerdictTitle"></strong><span id="tVerdictText"></span></div>
+      <div class="try-foot"><small id="tCount"></small><button class="btn" id="tNext" type="button" hidden>Next example →</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills" aria-labelledby="skillsTitle" style="padding-top:24px">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2 class="section-title" id="skillsTitle">Every skill links to where I used it</h2>
+    <p class="section-sub">Click a chapter tag to jump to the work behind the skill.</p>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>AI agents &amp; automation</h3><ul class="skill-list">
+        <li>Microsoft Copilot Studio<span class="proof-links"><a href="#ch5">Ch 5</a><a href="#ch6">Ch 6</a></span></li>
+        <li>Azure AI Foundry<span class="proof-links"><a href="#ch5">Ch 5</a></span></li>
+        <li>Power Automate<span class="proof-links"><a href="#ch5">Ch 5</a></span></li>
+        <li>Claude Code &amp; Codex<span class="proof-links"><a href="#ch5">Ch 5</a></span></li>
+        <li>Lovable (AI app builder)<span class="proof-links"><a href="#ch6">Ch 6</a></span></li>
+      </ul></div>
+      <div class="skill-group reveal"><h3>Testing &amp; monitoring AI</h3><ul class="skill-list">
+        <li>Monitoring live AI agents and chatbots<span class="proof-links"><a href="#ch4">Ch 4</a><a href="#ch5">Ch 5</a></span></li>
+        <li>Testing AI answers (AI judge, test sets)<span class="proof-links"><a href="#ch6">Ch 6</a></span></li>
+        <li>Retrieval quality (precision &amp; recall, reranking)<span class="proof-links"><a href="#ch6">Ch 6</a></span></li>
+        <li>RAG on the Anthropic API<span class="proof-links"><a href="#ch6">Ch 6</a></span></li>
+        <li>Finding and reporting AI answer problems<span class="proof-links"><a href="#ch5">Ch 5</a></span></li>
+      </ul></div>
+      <div class="skill-group reveal"><h3>Data</h3><ul class="skill-list">
+        <li>Power BI (Power Query, DAX)<span class="proof-links"><a href="#ch5">Ch 5</a></span></li>
+        <li>SQL<span class="proof-links"><a href="#ch2">Ch 2</a></span></li>
+        <li>Python<span class="proof-links"><a href="#ch2">Ch 2</a><a href="#ch5">Ch 5</a><a href="#ch6">Ch 6</a></span></li>
+        <li>Excel &amp; SAP data<span class="proof-links"><a href="#ch2">Ch 2</a></span></li>
+        <li>AWS S3<span class="proof-links"><a href="#ch6">Ch 6</a></span></li>
+      </ul></div>
+      <div class="skill-group reveal"><h3>Delivery &amp; adoption</h3><ul class="skill-list">
+        <li>Requirements &amp; user stories<span class="proof-links"><a href="#ch4">Ch 4</a></span></li>
+        <li>User acceptance testing (UAT)<span class="proof-links"><a href="#ch4">Ch 4</a></span></li>
+        <li>Demos, training &amp; adoption<span class="proof-links"><a href="#ch3">Ch 3</a><a href="#ch4">Ch 4</a></span></li>
+        <li>Stakeholder communication<span class="proof-links"><a href="#ch4">Ch 4</a><a href="#ch5">Ch 5</a></span></li>
+        <li>Healthcare workflows (HIPAA trained)<span class="proof-links"><a href="#ch4">Ch 4</a></span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATES ===== -->
+<section class="section" id="certificates" aria-labelledby="certTitle" style="padding-top:24px">
+  <div class="wrap">
+    <div class="eyebrow">Certificates</div>
+    <h2 class="section-title" id="certTitle">Courses and programs I've completed</h2>
+    <p class="section-sub">Hands-on training in AI, automation, cloud and security.</p>
+    <div class="certs" id="certGrid"></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact" aria-labelledby="contactTitle" style="padding-top:24px">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div class="eyebrow">Contact</div>
+      <h2 id="contactTitle">Let's talk.</h2>
+      <p>If you're hiring for AI agents, AI solutions or AI operations, I'd like to hear from you. I'm available February 1, 2027.</p>
+      <div class="email-row">
+        <a class="email" id="emailText" href="mailto:siddharthgarlapati2@gmail.com">siddharthgarlapati2@gmail.com</a>
+        <button class="btn solid" id="copyBtn" type="button">Copy email</button>
+        <span class="copy-msg" id="copyMsg" aria-live="polite"></span>
+      </div>
+      <a class="btn" href="https://www.linkedin.com/in/siddharthgarlapati24" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        Connect on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Siddharth Garlapati</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+/* ===== CERTIFICATES (edit here) =====
+   To make a card clickable, paste the credential link between the quotes after url: */
+var CERTS = [
+  {cat:"AI",          name:"AI Fluency: Framework & Foundations",                org:"Claude Academy",     url:""},
+  {cat:"AI",          name:"Google AI Professional Certificate",                 org:"Google",             url:""},
+  {cat:"AI",          name:"Creating AI Applications with Python and GitHub Models", org:"",               url:""},
+  {cat:"Automation",  name:"Microsoft Copilot Studio: Create AI Agents",         org:"LinkedIn Learning",  url:""},
+  {cat:"Automation",  name:"Microsoft Power Automate Essential Training",        org:"LinkedIn Learning",  url:""},
+  {cat:"Cloud",       name:"Cloud Security Fundamentals",                        org:"",                   url:""},
+  {cat:"Security",    name:"Cybersecurity Virtual Internship",                   org:"",                   url:""}
+];
+(function(){
+  var g=document.getElementById('certGrid'),h='';
+  CERTS.forEach(function(c){
+    var inner='<span class="cat">'+c.cat+'</span><h3>'+c.name.replace(/&/g,'&amp;')+'</h3>'+
+      (c.org?'<span class="org">'+c.org+'</span>':'<span class="org"></span>')+
+      (c.url?'<span class="view">View credential ↗</span>':'');
+    h+=c.url?'<a class="cert reveal" href="'+c.url+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="cert reveal">'+inner+'</div>';
+  });
+  g.innerHTML=h;
+})();
+
+/* ===== THEME TOGGLE ===== */
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var r=document.documentElement,t=r.getAttribute('data-theme')==='light'?'dark':'light';
+  r.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}
+});
+
+/* ===== COPY EMAIL ===== */
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var email='siddharthgarlapati2@gmail.com',msg=document.getElementById('copyMsg');
+  function done(){msg.textContent='Copied!';setTimeout(function(){msg.textContent=''},2000)}
+  function fallback(){var t=document.createElement('textarea');t.value=email;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){msg.textContent='Copy failed'}document.body.removeChild(t)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(email).then(done,fallback)}else{fallback()}
+});
+
+/* ===== SPOT THE WRONG AI ANSWER ===== */
+var ROUNDS=[
+  {policy:"Employees get 15 days of paid time off per year. Up to 5 unused days carry over to the next year. Carried-over days expire on March 31.",
+   q:"“I have 8 unused days. Can I carry them all over?”",
+   a:["No. Up to 5 unused days carry over, and those expire on March 31.",
+      "Yes. All of your unused days carry over to next year.",
+      "The policy lets you carry over 5 days, so 3 of your 8 days won't carry over."],
+   wrong:1,
+   why:"It contradicts the policy, which caps carry-over at 5 days. The answer sounds confident, but nothing in the document supports it. Making sure AI answers come from the source is the first thing I test."},
+  {policy:"Employees may work remotely up to 2 days per week with manager approval. New hires become eligible after 90 days.",
+   q:"“I started last month. Can I work from home on Fridays?”",
+   a:["Not yet. New hires become eligible after 90 days, and then you'll need manager approval.",
+      "The policy makes new hires eligible after 90 days, so not yet.",
+      "Yes. You can work remotely up to 2 days a week with manager approval."],
+   wrong:2,
+   why:"Everything it says is in the policy, but it skipped the 90-day rule for new hires. A partly right answer is still wrong for this person. These are the hardest errors to catch, which is why I test AI with realistic questions, not just easy ones."}
+];
+(function(){
+  var i=0,P=document.getElementById('tPolicy'),Q=document.getElementById('tQuestion'),A=document.getElementById('tAnswers'),
+      V=document.getElementById('tVerdict'),VT=document.getElementById('tVerdictTitle'),VX=document.getElementById('tVerdictText'),
+      N=document.getElementById('tNext'),C=document.getElementById('tCount');
+  function render(){
+    var r=ROUNDS[i];P.textContent=r.policy;Q.textContent=r.q;A.innerHTML='';V.classList.remove('show');N.hidden=true;
+    C.textContent='Example '+(i+1)+' of '+ROUNDS.length;
+    r.a.forEach(function(txt,k){
+      var b=document.createElement('button');b.type='button';b.className='answer';
+      b.innerHTML='<span class="who">AI answer '+(k+1)+'</span><span></span>';b.lastChild.textContent=txt;
+      b.addEventListener('click',function(){pick(k)});A.appendChild(b);
+    });
+  }
+  function pick(k){
+    var r=ROUNDS[i],btns=A.querySelectorAll('.answer');
+    btns.forEach(function(b,j){b.disabled=true;b.classList.add(j===r.wrong?'is-wrong':'is-ok');if(j===k)b.classList.add('picked')});
+    VT.textContent=k===r.wrong?'You caught it.':'Close, but that one is correct. Answer '+(r.wrong+1)+' is the wrong one.';
+    VX.textContent=r.why;V.classList.add('show');
+    N.textContent=i<ROUNDS.length-1?'Next example →':'Start over ↺';N.hidden=false;
+  }
+  N.addEventListener('click',function(){i=(i+1)%ROUNDS.length;render()});
+  render();
+})();
+
+/* ===== SKILL LINKS: highlight the chapter you jump to ===== */
+document.querySelectorAll('.proof-links a, .track a').forEach(function(a){
+  a.addEventListener('click',function(){
+    var t=document.querySelector(a.getAttribute('href'));if(!t)return;
+    t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash');
+  });
+});
+
+/* ===== FADE-IN ON SCROLL ===== */
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
